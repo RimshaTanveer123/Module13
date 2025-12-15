@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Objects and Arrays</title>
+</head>
+
+<body>
+
+    <h2>Tinu's Information (Object)</h2>
+    <p id="objectData"></p>
+
+    <h2>Favourite Colours (Array)</h2>
+    <p id="arrayData"></p>
+
+    <h2>Array Methods Result</h2>
+    <p id="arrayMethods"></p>
+
+    <script>
+        // Creating an object to store Tinu's information
+        var tinuInfo = {
+            name: "Tinu",
+            age: 20,
+            city: "Lahore",
+            hobby: "Painting"
+        };
+
+        // Printing object values using keys
+        document.getElementById("objectData").innerHTML =
+            "Name: " + tinuInfo.name + "<br>" +
+            "Age: " + tinuInfo.age + "<br>" +
+            "City: " + tinuInfo.city + "<br>" +
+            "Hobby: " + tinuInfo.hobby;
+
+        // Creating an array of favourite colours
+        var colours = ["Red", "Blue", "Green", "Pink", "Purple"];
+
+        // Printing array values using index numbers
+        document.getElementById("arrayData").innerHTML =
+            "First Colour: " + colours[0] + "<br>" +
+            "Second Colour: " + colours[1] + "<br>" +
+            "Third Colour: " + colours[2];
+
+        // Performing array methods
+        colours.push("Yellow");      // add element
+        colours.pop();               // remove last element
+        colours.sort();              // sort array
+
+        document.getElementById("arrayMethods").innerHTML =
+            "Colours after methods: " + colours.join(", ");
+
+        // Using arguments object
+        function showArguments() {
+            return "Total arguments passed: " + arguments.length;
+        }
+
+        document.write("<br><b>" + showArguments(10, 20, 30, 40) + "</b>");
+
+    </script>
+
+</body>
+</html>

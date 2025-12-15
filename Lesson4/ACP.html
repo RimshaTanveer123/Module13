@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum and Trigonometric Functions</title>
+</head>
+
+<body>
+
+    <h2>Sum of Arguments</h2>
+    <p id="sumResult"></p>
+
+    <h2>Trigonometric Values (in Degrees)</h2>
+    <p id="trigResult"></p>
+
+    <script>
+        // Function to calculate sum of arguments
+        function sumOfNumbers(...numbers) {
+            let sum = 0;
+            for (let i = 0; i < numbers.length; i++) {
+                sum += numbers[i];
+            }
+            return sum;
+        }
+
+        // Calling sum function
+        let result = sumOfNumbers(10, 20, 30, 40);
+        document.getElementById("sumResult").innerHTML =
+            "Sum of numbers: " + result;
+
+        // Function to print trigonometric values (default angle = 0)
+        function printTrigonometry(angle = 0) {
+            let radians = angle * (Math.PI / 180);
+
+            let sinValue = Math.sin(radians).toFixed(2);
+            let cosValue = Math.cos(radians).toFixed(2);
+            let tanValue = Math.tan(radians).toFixed(2);
+
+            return "Angle: " + angle + "° <br>" +
+                   "Sin: " + sinValue + "<br>" +
+                   "Cos: " + cosValue + "<br>" +
+                   "Tan: " + tanValue;
+        }
+
+        // Calling trigonometric function
+        document.getElementById("trigResult").innerHTML =
+            printTrigonometry(30);
+
+    </script>
+
+</body>
+</html>

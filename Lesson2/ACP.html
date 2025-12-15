@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Function</title>
+</head>
+
+<body>
+
+    <h2>Multiplication Using Function</h2>
+
+    <p id="result1"></p>
+    <p id="result2"></p>
+
+    <script>
+        // Function to multiply two numbers
+        function multiply(a, b) {
+
+            // Check if second value is undefined
+            if (b === undefined) {
+                return "Second value is missing. Please provide two numbers.";
+            } 
+            else {
+                return a * b;
+            }
+        }
+
+        // Calling function
+        document.getElementById("result1").innerHTML =
+            "Multiplication Result: " + multiply(5, 4);
+
+        document.getElementById("result2").innerHTML =
+            "Multiplication Result: " + multiply(6);
+    </script>
+
+</body>
+</html>
